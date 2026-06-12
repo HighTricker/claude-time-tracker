@@ -1,0 +1,15 @@
+{
+  "name": "hightricker",
+  "description": "HighTricker 的 Claude Code 插件目录。当前收录 claude-time-tracker（用时记录）。",
+  "owner": {
+    "name": "HighTricker",
+    "url": "https://github.com/HighTricker"
+  },
+  "plugins": [
+    {
+      "name": "claude-time-tracker",
+      "source": "./",
+      "description": "记录你在 Claude Code 中等待 Claude 的总时长，写入本地 SQLite，可随时自行生成 HTML 报告。"
+    }
+  ]
+}

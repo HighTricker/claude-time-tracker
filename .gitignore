@@ -1,0 +1,16 @@
+# SQLite 数据库（含 WAL 附属文件）—— 个人数据，绝不入库
+*.db
+*.db-wal
+*.db-shm
+
+# 生成的 HTML 报告（含个人数据）
+report.html
+*用时报告*.html
+*report*.html
+
+# Python
+__pycache__/
+*.pyc
+
+# 插件错误日志
+wait-tracker-error.log

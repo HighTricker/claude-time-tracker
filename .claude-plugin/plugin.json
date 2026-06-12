@@ -1,0 +1,14 @@
+{
+  "name": "claude-time-tracker",
+  "displayName": "Claude 计时插件",
+  "version": "1.0.0",
+  "description": "通过 hooks 静默记录你在 Claude Code 中等待 Claude 回复的时长，写入本地 SQLite。零第三方依赖、无网络、无后台服务、跨平台。",
+  "author": {
+    "name": "HighTricker",
+    "url": "https://github.com/HighTricker"
+  },
+  "homepage": "https://github.com/HighTricker/claude-time-tracker",
+  "repository": "https://github.com/HighTricker/claude-time-tracker",
+  "license": "MIT",
+  "keywords": ["tracking", "hooks", "metrics", "wait-time", "productivity", "sqlite", "analytics"]
+}
